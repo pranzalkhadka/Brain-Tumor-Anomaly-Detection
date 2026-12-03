@@ -1,0 +1,6 @@
+class_name,train,validation,test,Total
+glioma,0,0,383,383
+meningioma,0,0,396,396
+notumor,1005,252,400,1657
+pituitary,0,0,400,400
+Total,1005,252,1579,2836

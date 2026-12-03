@@ -1,0 +1,7 @@
+Model,Tumor Type,Total Images,Missed Tumors,False Negative Rate
+CAE,glioma,383,357,0.9321148825065274
+CAE,meningioma,396,330,0.8333333333333334
+CAE,pituitary,400,365,0.9125
+VAE,glioma,383,355,0.9268929503916449
+VAE,meningioma,396,327,0.8257575757575758
+VAE,pituitary,400,315,0.7875
